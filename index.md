@@ -33,6 +33,7 @@ Users on the Third-Party Software forum on Manjaro generates a large volume of d
 | How do I install Davinci Resolve on Manjaro Linux? | 11 | 1038 |  | DaVinci Resolve | Manjaro Linux | Installation / updating / removal |
 | ThermalRight AIO .exe software | 10 | 3023 |  | Thermal Right AIO |  | Access / modification |
 | Installing and using XLibre on Manjaro | 9 | 413 |  | XLibre |  | Installation / updating / removal |
+
 ***TAB1** Third-Party Software category sample results ranked by number of replies, with named entities and problem states derived from subject lines.*
 
  ```
