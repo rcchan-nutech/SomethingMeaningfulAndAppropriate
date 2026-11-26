@@ -8,9 +8,9 @@
 | *Interests* | Photography, visual communication |
 
 ---
-> I am totally a technical expert and know all the technical things
->  (*I'm lying*)
+> I am totally a technical expert and know all the technical things (*I'm lying*)
 ---
+
 # Manjaro forum sample--there were 2 samples, right? shows installation, updating, and removal problems dominate topics like Python, Firefox, VLC Media Player, and more, while AppImage uniquely spans seven different problem states 
 
 Forum users frequently ask about third-party software on Manjaro. User inquiries generate various needs for support and related problem states, identifying patterns with software and problem states. This white paper analyzes the top forum topics to identify patterns in third party software and problem states.The samples reveal that installation, updating, and removal issues dominate overall, while AppImage generates various issues across six distinct problem states: 
