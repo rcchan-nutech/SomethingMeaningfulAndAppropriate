@@ -7,9 +7,9 @@
 | *Role* | Technical Communicator
 | *Interests* | Photography, visual communication |
 
----
 > I am totally a technical expert and know all the technical things (*I'm lying*)
----
+
+---------------------------------------------------------
 
 # Manjaro forum sample--there were 2 samples, right? shows installation, updating, and removal problems dominate topics like Python, Firefox, VLC Media Player, and more, while AppImage uniquely spans seven different problem states 
 
